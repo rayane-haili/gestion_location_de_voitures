@@ -1,0 +1,71 @@
+<?php
+if ($id!='') {$action="index.php?action={$cible}&id={$id}";}
+else {$action="index.php?action={$cible}";}
+$corps =<<<EOT
+  <form method="post" action="{$action}" name="form_user" >
+  <table>
+
+    <tr>
+      <td><label> Nom </label></td>
+      <td><input type="text" name="nom_client" placeholder="Rayane" value="{$nom_client}"></td>
+      <td class="w3-text-red">{$erreur["nom_client"]}</td>
+      </tr>
+
+      <tr>
+        <td><label> Télephone</label></td>
+        <td><input type="text" name="telephone_client" placeholder="0 ou +33 6 12 34 56 78" value="{$telephone_client}"></td>
+        <td class="w3-text-red">{$erreur["telephone_client"]}</td>
+        </tr>
+
+        <tr>
+          <td><label> Numéro de permis</label></td>
+          <td><input type="text" name="num_permis" placeholder="34 WX 56 ZZ 78 K9" value="{$num_permis}"></td>
+          <td class="w3-text-red">{$erreur["num_permis"]}</td>
+          </tr>
+          
+      <tr>
+        <td><label> Marque</label></td>
+        <td><input type="text" name="marque" placeholder="Fiat" value="{$marque}"></td>
+        <td class="w3-text-red">{$erreur["marque"]}</td>
+      </tr>
+
+      <tr>
+      <td><label> Modele</label></td>
+      <td><input type="text" name="modele" placeholder="500" value="{$modele}"></td>
+      <td class="w3-text-red">{$erreur["modele"]}</td>
+      </tr>
+
+      <tr>
+        <td><label> Plaque d'immatriculation</label></td>
+        <td><input type="text" name="num_immatriculation" placeholder="GH-357-PL" value="{$num_immatriculation}"></td>
+        <td class="w3-text-red">{$erreur["num_immatriculation"]}</td>
+        </tr>
+
+              <tr>
+                <td><label> Debut de location</label></td>
+                <td><input type="text" name="date_debut" placeholder="jj-mm-aaaa" value="{$date_debut}"></td>
+                <td class="w3-text-red">{$erreur["date_debut"]}</td>
+                </tr>
+
+                <tr>
+                  <td><label> Fin de location</label></td>
+                  <td><input type="text" name="date_fin" placeholder="jj-mm-aaaa" value="{$date_fin}"></td>
+                  <td class="w3-text-red">{$erreur["date_fin"]}</td>
+                  </tr>
+
+                  <tr>
+                    <td><label> Prix de location</label></td>
+                    <td><input type="text" name="prix" placeholder="26€ /jour" value="{$prix}"></td>
+                    <td class="w3-text-red">{$erreur["prix"]}</td>
+                    </tr>
+
+
+      <tr>
+        <td><input class ="btn" type="submit" name="user_valider" value="Valider"></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+  </form>
+EOT;
+?>
